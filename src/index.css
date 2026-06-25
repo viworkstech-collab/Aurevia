@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    overflow-x: hidden;
+    background: #fafaf7;
+    color: #333333;
+    font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .dark body {
+    background: #151716;
+    color: #f7f7f2;
+  }
+
+  img {
+    max-width: 100%;
+  }
+}
+
+@layer components {
+  .container-pad {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .glass {
+    @apply border border-white/60 bg-white/80 shadow-soft backdrop-blur-2xl dark:border-white/10 dark:bg-white/10;
+  }
+
+  .btn-primary {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-charcoal px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:shadow-glow dark:bg-ivory dark:text-charcoal;
+  }
+
+  .btn-soft {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-charcoal/10 bg-white px-5 py-3 text-sm font-semibold text-charcoal transition hover:-translate-y-0.5 hover:border-sage hover:shadow-soft dark:border-white/10 dark:bg-white/10 dark:text-white;
+  }
+
+  .input {
+    @apply w-full rounded-2xl border border-charcoal/10 bg-white px-4 py-3 text-sm outline-none transition placeholder:text-charcoal/45 focus:border-sage focus:ring-4 focus:ring-sage/20 dark:border-white/10 dark:bg-white/10 dark:text-white dark:placeholder:text-white/45;
+  }
+}
